@@ -1,0 +1,3 @@
+- Developed a terminal-based drawing tool in C that rendered user-selected letters from drawing commands stored in an external file.
+- Implemented a linked list to dynamically store and retrieve letter-command pairs without assuming file size or command order.
+- Managed variable-length drawing commands utilizing dynamic memory allocation and parsed file input and command-line arguments across modular source files utilizing strtok(), argc/argv, and a Makefile.
